@@ -1,0 +1,33 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+streamlit==1.33.0
+python-dotenv==1.0.1
+
+# Cloud model SDKs
+google-generativeai==0.5.4
+google-genai==0.3.0
+groq==0.5.0
+
+# Local model via Ollama REST
+requests==2.31.0
+
+# Evaluation metrics
+nltk==3.8.1
+rouge-score==0.1.2
+bert-score==0.3.13
+
+# Database & data
+pandas==2.2.2
+
+# Analysis & stats
+scipy==1.13.0
+numpy==1.26.4
+
+# Visualizations
+matplotlib==3.8.4
+plotly==5.22.0
+kaleido==0.2.1
+seaborn==0.13.2
+
+# System monitoring
+psutil==5.9.8

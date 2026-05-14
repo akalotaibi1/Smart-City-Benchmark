@@ -1,0 +1,1202 @@
+[
+    {
+        "id": "T001",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T002",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T003",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T004",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T005",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W001",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W002",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W003",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W004",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W005",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S001",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S002",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S003",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S004",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S005",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E001",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E002",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E003",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E004",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E005",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T006",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T007",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T008",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T009",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T010",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W006",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W007",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W008",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W009",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W010",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S006",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S007",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S008",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S009",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S010",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E006",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E007",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E008",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E009",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E010",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T011",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T012",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T013",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T014",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T015",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W011",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W012",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W013",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W014",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W015",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S011",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S012",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S013",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S014",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S015",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E011",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E012",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E013",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E014",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E015",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T016",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T017",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T018",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T019",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T020",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W016",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W017",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W018",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W019",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W020",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S016",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S017",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S018",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S019",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S020",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E016",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E017",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E018",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E019",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E020",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T021",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T022",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T023",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T024",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T025",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W021",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W022",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W023",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W024",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W025",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S021",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S022",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S023",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S024",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S025",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E021",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E022",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E023",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E024",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E025",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T026",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T027",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T028",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T029",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T030",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W026",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W027",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W028",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W029",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W030",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S026",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S027",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S028",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S029",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S030",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E026",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E027",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E028",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E029",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E030",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T031",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T032",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T033",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T034",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T035",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W031",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W032",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W033",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W034",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W035",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S031",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S032",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S033",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S034",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S035",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E031",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E032",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E033",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E034",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E035",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T036",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T037",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T038",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T039",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T040",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W036",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W037",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W038",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W039",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W040",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S036",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S037",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S038",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S039",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S040",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E036",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E037",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E038",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E039",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E040",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T041",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T042",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T043",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T044",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T045",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W041",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W042",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W043",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W044",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W045",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S041",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S042",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S043",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S044",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S045",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E041",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E042",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E043",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E044",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E045",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    },
+    {
+        "id": "T046",
+        "domain": "Traffic",
+        "query": "Is there any congestion on Main Street right now?",
+        "ground_truth": "Yes, there is heavy congestion on Main Street due to an accident at the 4th Avenue intersection. Expected delay is 20 minutes."
+    },
+    {
+        "id": "T047",
+        "domain": "Traffic",
+        "query": "What is the best alternative route to the airport avoiding Highway 101?",
+        "ground_truth": "The best alternative route is taking the I-280 North, then exiting at San Bruno Ave. This adds roughly 5 minutes but bypasses the Highway 101 closure."
+    },
+    {
+        "id": "T048",
+        "domain": "Traffic",
+        "query": "Are there any available parking spots near the central library?",
+        "ground_truth": "Currently, the underground parking lot at the central library is full. However, there are 12 open spots in the surface lot on 5th Street, two blocks away."
+    },
+    {
+        "id": "T049",
+        "domain": "Traffic",
+        "query": "Is the subway line 3 running on schedule?",
+        "ground_truth": "Subway line 3 is experiencing minor delays of 5-8 minutes due to signal maintenance at Union Station, but is otherwise running."
+    },
+    {
+        "id": "T050",
+        "domain": "Traffic",
+        "query": "What time does the downtown toll congestion charge end today?",
+        "ground_truth": "The downtown congestion charge is active from 7:00 AM to 6:00 PM. It ends at 6:00 PM today."
+    },
+    {
+        "id": "W046",
+        "domain": "Weather",
+        "query": "What is the air quality index (AQI) downtown today?",
+        "ground_truth": "The Air Quality Index downtown is currently 42, which is considered 'Good'. The primary pollutant is fine particulate matter (PM2.5)."
+    },
+    {
+        "id": "W047",
+        "domain": "Weather",
+        "query": "Is it going to rain this afternoon?",
+        "ground_truth": "Yes, there is an 80% chance of light showers starting around 3:00 PM and ending by 6:00 PM."
+    },
+    {
+        "id": "W048",
+        "domain": "Weather",
+        "query": "Are there any heat advisories in effect for the weekend?",
+        "ground_truth": "A heat advisory is in effect for Saturday and Sunday, with temperatures expected to reach 98\u00b0F. Cooling centers will be open across the city."
+    },
+    {
+        "id": "W049",
+        "domain": "Weather",
+        "query": "What are the pollen levels today?",
+        "ground_truth": "Pollen levels are currently 'High', particularly for oak and birch tree pollen. Allergy sufferers should take precautions."
+    },
+    {
+        "id": "W050",
+        "domain": "Weather",
+        "query": "Has the water pressure issue in the North district been resolved?",
+        "ground_truth": "Yes, the water main repair in the North district was completed at 10:00 AM, and normal pressure has been fully restored."
+    },
+    {
+        "id": "S046",
+        "domain": "Services",
+        "query": "How do I report a missed garbage pickup?",
+        "ground_truth": "You can report a missed garbage pickup by calling 311, using the city's mobile app, or submitting a form on the city website under the Sanitation department page."
+    },
+    {
+        "id": "S047",
+        "domain": "Services",
+        "query": "What documents do I need to apply for a residential parking permit?",
+        "ground_truth": "To apply for a residential parking permit, you need a valid driver's license, your vehicle registration, and a proof of residency such as a recent utility bill."
+    },
+    {
+        "id": "S048",
+        "domain": "Services",
+        "query": "What are the opening hours for the Southside public pool?",
+        "ground_truth": "The Southside public pool is open from 6:00 AM to 8:00 PM on weekdays, and 8:00 AM to 6:00 PM on weekends."
+    },
+    {
+        "id": "S049",
+        "domain": "Services",
+        "query": "Is the city council meeting open to the public this week?",
+        "ground_truth": "Yes, the city council meeting this Thursday at 7:00 PM is open to the public. It will be held in the main chamber at City Hall."
+    },
+    {
+        "id": "S050",
+        "domain": "Services",
+        "query": "Where can I recycle old electronics?",
+        "ground_truth": "Old electronics can be recycled at the city's e-waste drop-off center located at 1500 Industrial Pkwy, open Saturdays from 9 AM to 1 PM."
+    },
+    {
+        "id": "E046",
+        "domain": "Events",
+        "query": "What time does the downtown music festival start on Saturday?",
+        "ground_truth": "The downtown music festival begins at 12:00 PM (noon) on Saturday, with the first band taking the main stage at 1:00 PM."
+    },
+    {
+        "id": "E047",
+        "domain": "Events",
+        "query": "Which streets will be closed for the marathon this Sunday?",
+        "ground_truth": "Main Street, Elm Avenue, and 5th through 12th Streets will be closed on Sunday from 5:00 AM until 2:00 PM for the annual marathon."
+    },
+    {
+        "id": "E048",
+        "domain": "Events",
+        "query": "Are there any farmers markets open today?",
+        "ground_truth": "Yes, the Riverside Farmers Market is open today from 8:00 AM to 1:00 PM at the waterfront plaza."
+    },
+    {
+        "id": "E049",
+        "domain": "Events",
+        "query": "How much are tickets for the summer outdoor movie series?",
+        "ground_truth": "The summer outdoor movie series at Centennial Park is completely free to the public. No tickets are required."
+    },
+    {
+        "id": "E050",
+        "domain": "Events",
+        "query": "Where is the voting location for District 4 in the upcoming mayoral election?",
+        "ground_truth": "For District 4, the primary polling location is the gymnasium at Lincoln High School, located at 800 Schoolhouse Road."
+    }
+]
